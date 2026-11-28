@@ -1,0 +1,4 @@
+{
+    "cmake.sourceDirectory": "C:/nexus_os/linux",
+    "java.compile.nullAnalysis.mode": "automatic"
+}
